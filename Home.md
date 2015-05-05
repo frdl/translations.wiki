@@ -3,9 +3,13 @@ This repository is about Internationalization and Localization of the [frdl/webf
 
 * Translation interfaces are still work in progress...
 * If you are interested into contribute as translator, please contact 
-  @shortymc https://github.com/shortymc
+  
+  https://github.com/shortymc
+
   or
-  @wehowski https://github.com/wehowski
+
+  https://github.com/wehowski
+
 
 
 
